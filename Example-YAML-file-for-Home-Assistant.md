@@ -1,4 +1,15 @@
-Here is an example YAML file provided by @tony-fav
+Courtesy of @tony-fav:
+
+I just wanted to share my HA yaml configuration for anyone else interested.
+
+It's a bit more complicated than it could be. It would be significantly if the status topic was split into door_state, obstruction_state, and LWT. Additionally, if state publications were retained, it would know status on HA restart.
+
+This created 4 entities: the cover itself, the light button, the obstruction binary sensor, and a button for the query command which is useful for getting the other entities back to an available state if HA restarts.
+
+
+![](https://user-images.githubusercontent.com/42725386/196545212-f1f8cc62-7480-4be0-9492-f1552655beca.png)
+
+
 
 ```yaml
 mqtt:
