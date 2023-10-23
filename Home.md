@@ -3,12 +3,12 @@ Welcome to the ratgdo wiki!
 Known/tested Compatibility by Manufacturer
 
 
-
-  |   |   | ratgdo hardware version |  
--- | -- | -- | -- | --
-Manufacturer | Model | Control Protocol | v2.0 | v2.5 | notes
-Chamberlain/LiftMaster | Yellow Learn Button | Security + 2.0 | x | x | excluding wall mounted jackshaft openers 8500, 8500C, RJO20
-Chamberlain/LiftMaster | 8500, 8500C, RJ020 | Security + 1.0 |   | x | yellow learn button, but older wireline control protocol
-Chamberlain/LiftMaster | Purple, Red, Orange Learn Button | Security + 1.0 |   | x |  
-Genie | H8000D | Dry Contact |   | x | no obstruction sensing, voltage too high
-
+<table>
+<thead><tr class="tableizer-firstrow"><th></th><th>&nbsp;</th><th>&nbsp;</th><th colspan="2">ratgdo hardware version</th><th>&nbsp;</th></tr>
+ <tr><th>Manufacturer</th><th>Model</th><th>Control Protocol</th><th>v2.0</th><th>v2.5</th><th>notes</th></tr>
+</thead><tbody>
+ <tr><td>Chamberlain/LiftMaster</td><td>Yellow Learn Button</td><td>Security + 2.0</td><td>x</td><td>x</td><td>excluding wall mounted jackshaft openers 8500, 8500C, RJO20</td></tr>
+ <tr><td>Chamberlain/LiftMaster</td><td>8500, 8500C, RJ020</td><td>Security + 1.0</td><td>&nbsp;</td><td>x</td><td>yellow learn button, but older wireline control protocol</td></tr>
+ <tr><td>Chamberlain/LiftMaster</td><td>Purple, Red, Orange Learn Button</td><td>Security + 1.0</td><td>&nbsp;</td><td>x</td><td>&nbsp;</td></tr>
+ <tr><td>Genie</td><td>H8000D</td><td>Dry Contact</td><td>&nbsp;</td><td>x</td><td>no obstruction sensing, voltage too high</td></tr>
+</tbody></table>
