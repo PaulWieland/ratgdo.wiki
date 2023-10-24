@@ -28,7 +28,7 @@ Known/tested Compatibility by Manufacturer
 			<td>Security + 2.0</td>
 			<td>x</td>
 			<td>x</td>
-			<td>Excluding certain wall mounted jackshaft openers 8500, 8500C, RJO20</td>
+			<td>Excluding certain wall mounted jackshaft openers 8500, 8500C, RJO20. Model 8500W is ok.</td>
 		</tr>
 		<tr>
 			<td>Chamberlain/LiftMaster</td>
