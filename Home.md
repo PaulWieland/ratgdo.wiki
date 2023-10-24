@@ -2,6 +2,7 @@ Welcome to the ratgdo wiki!
 
 Known/tested Compatibility by Manufacturer
 
+Submit a [reply here](https://github.com/PaulWieland/ratgdo/issues/148) to get a new model added to this list.
 
 <table>
 	<thead>
