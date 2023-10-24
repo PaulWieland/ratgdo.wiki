@@ -40,12 +40,12 @@ Submit a [reply here](https://github.com/PaulWieland/ratgdo/issues/148) to get a
 			<td>yellow learn button, but older wireline control protocol</td>
 		</tr>
 		<tr>
-			<td>Chamberlain/LiftMaster</td>
-			<td> MJ3800MYQ </td>
+			<td>Chamberlain/LiftMaster/Merlin</td>
+			<td>14 Terminal / Yellow Learn Button</td>
 			<td>Security + 2.0</td>
 			<td>x</td>
 			<td>x</td>
-			<td>ROW openers use green terminal #1 for serial and not the red terminal.</td>
+			<td>ROW openers with 14 terminals use green terminal #1 for serial and not the red terminal.</td>
 		</tr>
 		<tr>
 			<td>Chamberlain/LiftMaster</td>
