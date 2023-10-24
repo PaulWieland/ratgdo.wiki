@@ -40,6 +40,14 @@ Known/tested Compatibility by Manufacturer
 		</tr>
 		<tr>
 			<td>Chamberlain/LiftMaster</td>
+			<td> MJ3800MYQ </td>
+			<td>Security + 2.0</td>
+			<td>x</td>
+			<td>x</td>
+			<td>ROW openers use green terminal #1 for serial and not the red terminal.</td>
+		</tr>
+		<tr>
+			<td>Chamberlain/LiftMaster</td>
 			<td>Purple, Red, Orange Learn Button</td>
 			<td>Security + 1.0</td>
 			<td>&nbsp;</td>
