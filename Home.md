@@ -10,5 +10,5 @@ Known/tested Compatibility by Manufacturer
  <tr><td>Chamberlain/LiftMaster</td><td>Yellow Learn Button</td><td>Security + 2.0</td><td>x</td><td>x</td><td>excluding wall mounted jackshaft openers 8500, 8500C, RJO20</td></tr>
  <tr><td>Chamberlain/LiftMaster</td><td>8500, 8500C, RJ020</td><td>Security + 1.0</td><td>&nbsp;</td><td>x</td><td>yellow learn button, but older wireline control protocol</td></tr>
  <tr><td>Chamberlain/LiftMaster</td><td>Purple, Red, Orange Learn Button</td><td>Security + 1.0</td><td>&nbsp;</td><td>x</td><td>&nbsp;</td></tr>
- <tr><td>Genie</td><td>H8000D</td><td>Dry Contact</td><td>&nbsp;</td><td>x</td><td>no obstruction sensing, voltage too high</td></tr>
+ <tr><td>Genie</td><td>H8000D</td><td>Dry Contact</td><td>&nbsp;</td><td>x</td><td>user accessible limit switch terminals, no obstruction sensing, voltage too high</td></tr>
 </tbody></table>
