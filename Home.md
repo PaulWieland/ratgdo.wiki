@@ -33,7 +33,7 @@ Submit a [reply here](https://github.com/PaulWieland/ratgdo/issues/148) to get a
 		</tr>
 		<tr>
 			<td>Chamberlain/LiftMaster</td>
-			<td>8500, 8500C, RJ020</td>
+			<td>8500, 8500C, RJ020, RJ020C</td>
 			<td>Security + 1.0</td>
 			<td>&nbsp;</td>
 			<td>x</td>
