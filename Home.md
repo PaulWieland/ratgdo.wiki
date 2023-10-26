@@ -45,7 +45,7 @@ Submit a [reply here](https://github.com/PaulWieland/ratgdo/issues/148) to get a
 			<td>Security + 2.0</td>
 			<td>x</td>
 			<td>x</td>
-			<td>ROW openers with 14 terminals use green terminal #1 for serial and not the red terminal.</td>
+			<td>ROW openers with 14 terminals use first green terminal (sometimes labeld #0, sometimes #1) for serial instead of the red terminal.</td>
 		</tr>
 		<tr>
 			<td>Chamberlain/LiftMaster</td>
