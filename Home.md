@@ -29,7 +29,7 @@ Submit a [reply here](https://github.com/PaulWieland/ratgdo/issues/148) to get a
 			<td>Security + 2.0</td>
 			<td>x</td>
 			<td>x</td>
-			<td>Excluding certain wall mounted jackshaft openers 8500, 8500C, RJO20, RJO20C. Model 8500W is ok.</td>
+			<td>Excluding certain wall mounted jackshaft openers 8500, 8500C, RJO20, RJO20C. Model 8500W & RJ070 are ok.</td>
 		</tr>
 		<tr>
 			<td>Chamberlain/LiftMaster</td>
