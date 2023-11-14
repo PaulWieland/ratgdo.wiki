@@ -41,7 +41,7 @@ Submit a [reply here](https://github.com/PaulWieland/ratgdo/issues/148) to get a
 		</tr>
 		<tr>
 			<td>Chamberlain/LiftMaster/Merlin</td>
-			<td>14 Terminal / Yellow Learn Button</td>
+			<td>11 / 14 Terminal / Yellow Learn Button</td>
 			<td>Security + 2.0</td>
 			<td>x</td>
 			<td>x</td>
