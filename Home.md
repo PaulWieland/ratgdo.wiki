@@ -1,9 +1,6 @@
 Welcome to the ratgdo wiki!
 
 Known/tested Compatibility by Manufacturer
-
-Submit a [reply here](https://github.com/PaulWieland/ratgdo/issues/148) to get a new model added to this list.
-
 <table>
 	<thead>
 		<tr>
@@ -62,6 +59,14 @@ Submit a [reply here](https://github.com/PaulWieland/ratgdo/issues/148) to get a
 			<td>&nbsp;</td>
 			<td>x</td>
 			<td>user accessible limit switch terminals, no obstruction sensing, voltage too high</td>
+		</tr>
+		<tr>
+			<td>Genie</td>
+			<td>2028H</td>
+			<td>Dry Contact</td>
+			<td>&nbsp;</td>
+			<td>x</td>
+			<td>No limit switch access, no obstruction sensing, voltage too high</td>
 		</tr>
 	</tbody>
 </table>
