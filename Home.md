@@ -48,8 +48,8 @@ Known/tested Compatibility by Manufacturer
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td>Chamberlain/LiftMaster Commercial</td>
-			<td>&nbsp;</td>
+			<td>Chamberlain/LiftMaster</td>
+			<td>Commercial</td>
 			<td>Dry Contact</td>
 			<td>&nbsp;</td>
 		</tr>
